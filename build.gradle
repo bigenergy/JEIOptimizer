@@ -92,10 +92,10 @@ sourceSets.main.resources { srcDir 'src/generated/resources' }
 
 
 dependencies {
-    compileOnly "curse.maven:jei-238222:9393327"
-    runtimeOnly "curse.maven:jei-238222:9393327"
-    compileOnly "curse.maven:mezzconfig-1689768:9374030"
-    runtimeOnly "curse.maven:mezzconfig-1689768:9374030"
+    compileOnly "curse.maven:jei-238222:9882346"
+    runtimeOnly "curse.maven:jei-238222:9882346"
+    compileOnly "curse.maven:mezzconfig-1689768:9527937"
+    runtimeOnly "curse.maven:mezzconfig-1689768:9527937"
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.
